@@ -1,0 +1,48 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .Navbar{
+        display: flex;
+
+        .item{
+            list-style: none;
+            padding: 16px;
+        }
+    }
+}
+
+
+.body{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.Formulario{
+    display: flex;
+    flex-direction: column;
+
+    .TituloInput{
+        
+    }
+
+    .input{
+        height: 26px;
+        width: 300px;
+        margin-bottom: 16px;
+    }
+
+    .botao{
+        width: 150px;
+        height: 26px;
+        border-radius: 4px;
+        border: none;
+        background-color: rgb(31, 220, 91);
+        color: white;
+        
+    }
+
+}
